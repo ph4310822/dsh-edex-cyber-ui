@@ -1,0 +1,92 @@
+/* CALENDAR widget (featured): month calendar with copper selected-date
+   highlight. */
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2px;
+}
+
+.title {
+  color: var(--edex-green);
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.arrow {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  border: 1px solid var(--edex-border);
+  background: transparent;
+  color: var(--edex-green);
+  font-size: 8px;
+  line-height: 12px;
+  cursor: pointer;
+}
+
+.arrow:hover {
+  border-color: var(--edex-green);
+}
+
+.week {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 1px;
+}
+
+.wd {
+  text-align: center;
+  color: var(--edex-dim);
+  font-size: 7px;
+  letter-spacing: 1px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 1px;
+}
+
+.day {
+  aspect-ratio: 1;
+  border: 1px solid color-mix(in srgb, var(--edex-border) 40%, transparent);
+  background: transparent;
+  color: var(--edex-dim);
+  font-family: var(--edex-font);
+  font-size: 7px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+}
+
+.day:hover:not(.blank) {
+  border-color: var(--edex-green);
+  color: var(--edex-green);
+}
+
+.blank {
+  visibility: hidden;
+}
+
+/* Selected date: copper-orange highlight (the secondary accent), with a
+   gentle pulse so the widget carries a visible running animation. */
+.sel {
+  background: color-mix(in srgb, var(--edex-amber) 25%, transparent);
+  border-color: var(--edex-amber);
+  color: var(--edex-amber);
+  box-shadow: 0 0 3px color-mix(in srgb, var(--edex-amber) 50%, transparent);
+  animation: cyberSelPulse 2s ease-in-out infinite;
+}
+
+@keyframes cyberSelPulse {
+  0%, 100% { box-shadow: 0 0 3px color-mix(in srgb, var(--edex-amber) 50%, transparent); opacity: 1; }
+  50% { box-shadow: 0 0 7px color-mix(in srgb, var(--edex-amber) 85%, transparent); opacity: 0.7; }
+}

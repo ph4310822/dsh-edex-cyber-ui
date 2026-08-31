@@ -1,0 +1,42 @@
+/* SUBSCRIPTIONS widget: growth value + line chart. */
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.value {
+  color: var(--edex-green);
+  font-size: 16px;
+  letter-spacing: 2px;
+  text-shadow: 0 0 5px color-mix(in srgb, var(--edex-green) 60%, transparent);
+}
+
+.label {
+  color: var(--edex-dim);
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+
+.chart {
+  width: 100%;
+  height: auto;
+  min-height: 24px;
+}
+
+.foot {
+  display: flex;
+  justify-content: space-between;
+}
+
+.k {
+  color: var(--edex-dim);
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+
+.v {
+  color: var(--edex-green);
+  font-size: 9px;
+}

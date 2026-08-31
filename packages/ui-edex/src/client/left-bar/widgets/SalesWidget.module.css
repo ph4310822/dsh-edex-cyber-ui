@@ -1,0 +1,61 @@
+/* SALES widget: big number + bar chart. */
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.value {
+  color: var(--edex-green);
+  font-size: 20px;
+  letter-spacing: 2px;
+  text-shadow: 0 0 6px color-mix(in srgb, var(--edex-green) 60%, transparent);
+}
+
+.unit {
+  color: var(--edex-dim);
+  font-size: 12px;
+}
+
+.label {
+  color: var(--edex-dim);
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+
+.bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 1px;
+  width: 100%;
+}
+
+.barCol {
+  display: flex;
+  align-items: flex-end;
+  height: 100%;
+}
+
+.barFill {
+  width: 100%;
+  background: var(--edex-green);
+  opacity: 0.8;
+  box-shadow: 0 0 2px color-mix(in srgb, var(--edex-green) 50%, transparent);
+}
+
+.foot {
+  display: flex;
+  justify-content: space-between;
+}
+
+.k {
+  color: var(--edex-dim);
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+
+.v {
+  color: var(--edex-green);
+  font-size: 9px;
+}

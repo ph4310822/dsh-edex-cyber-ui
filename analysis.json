@@ -1,0 +1,125 @@
+{
+  "metadata": {
+    "filename": "maxresdefault.jpg",
+    "source": "vision",
+    "url": null
+  },
+  "theme": {
+    "background": "#040a18",
+    "panelTone": "#0b4c71",
+    "primaryAccent": "#27c2ff",
+    "secondaryAccent": "#a94a3c",
+    "textPrimary": "#ddf6ff",
+    "textSecondary": "#9aa8b2",
+    "semanticColors": {
+      "success": "#35c96a",
+      "warn": "#d6a34e",
+      "error": "#e05a5a",
+      "info": "#27c2ff"
+    },
+    "glowColor": "#27c2ff"
+  },
+  "borderFeatures": {
+    "frame": {
+      "presence": "corner-brackets",
+      "style": "solid",
+      "widthPx": 1,
+      "color": "#2c5c77",
+      "cornerRadiusPx": 0,
+      "glow": {
+        "color": "#27c2ff",
+        "blurPx": 4,
+        "intensity": "subtle"
+      },
+      "notes": "Outer HUD boundary is a thin neon-blue hairline with chamfered/beveled cut corners and corner brackets (not a closed rectangle); subtle blue glow"
+    },
+    "cards": {
+      "presence": "corner-brackets",
+      "style": "solid",
+      "widthPx": 1,
+      "color": "#27c2ff",
+      "cornerRadiusPx": 0,
+      "glow": {
+        "color": "#27c2ff",
+        "blurPx": 4,
+        "intensity": "subtle"
+      },
+      "notes": "Each dashboard card is a thin neon-blue bracket frame with chamfered/beveled cut corners and corner-bracket decorations; 0px radius; subtle glow; deep blue panel fill"
+    },
+    "dividers": {
+      "presence": "partial-top",
+      "style": "solid",
+      "widthPx": 1,
+      "color": "#2c5c77",
+      "cornerRadiusPx": 0,
+      "glow": {
+        "color": null,
+        "blurPx": 0,
+        "intensity": null
+      },
+      "notes": "Thin blue-gray 1px separators; no glow"
+    },
+    "inputs": {
+      "presence": "none",
+      "style": "none",
+      "widthPx": 1,
+      "color": "#27c2ff",
+      "cornerRadiusPx": 0,
+      "glow": {
+        "color": null,
+        "blurPx": 0,
+        "intensity": null
+      },
+      "notes": "Composer inherits the neon-blue hairline language"
+    },
+    "activeIndicators": {
+      "presence": "partial",
+      "style": "solid",
+      "widthPx": 2,
+      "color": "#a94a3c",
+      "cornerRadiusPx": 0,
+      "glow": {
+        "color": "#a94a3c",
+        "blurPx": 6,
+        "intensity": "moderate"
+      },
+      "notes": "Active/selected elements highlighted with a copper-orange line + moderate glow (the secondary accent is the active-state highlight)"
+    }
+  },
+  "layout": {
+    "regions": [
+      { "name": "topBar", "topBar": true, "description": "nav bar with brand, links, search" },
+      { "name": "leftBar", "leftBar": true, "description": "hero + metric cards (sales, subscriptions)" },
+      { "name": "center", "center": true, "description": "central area hosts the original workspace" },
+      { "name": "rightBar", "rightBar": true, "description": "calendar + goals cards" },
+      { "name": "bottomBar", "bottomBar": true, "description": "bottom status/footer" }
+    ]
+  },
+  "keyElements": [
+    { "type": "hero", "description": "hero section with big title, subtitle, CTA buttons (Get Started / Browse)", "region": "center" },
+    { "type": "salesCard", "description": "sales card: big number + bar chart", "region": "leftBar" },
+    { "type": "subscriptionsCard", "description": "subscriptions card: growth + line chart", "region": "leftBar" },
+    { "type": "calendarCard", "description": "calendar card with month title, arrows, date grid, selected date highlight", "region": "rightBar" },
+    { "type": "goalsCard", "description": "goals card: value + +/- controls + bar chart", "region": "rightBar" },
+    { "type": "navBar", "description": "top nav with brand/links/search", "region": "topBar" }
+  ],
+  "widgets": {
+    "reference": [
+      { "name": "SALES", "type": "barCard", "region": "leftBar", "description": "big number + bar chart" },
+      { "name": "SUBSCRIPTIONS", "type": "lineCard", "region": "leftBar", "description": "growth value + line chart" },
+      { "name": "CALENDAR", "type": "calendar", "region": "rightBar", "description": "month calendar with date grid and selected highlight" },
+      { "name": "GOALS", "type": "goalsCard", "region": "rightBar", "description": "value + +/- controls + bar chart" }
+    ],
+    "matches": [
+      { "reference": "SALES", "slot": "cpu", "match": "partial" },
+      { "reference": "SUBSCRIPTIONS", "slot": "traffic", "match": "partial" },
+      { "reference": "GOALS", "slot": "processes", "match": "partial" },
+      { "reference": "CALENDAR", "slot": null, "match": null }
+    ],
+    "featured": {
+      "reference": "CALENDAR",
+      "name": "CALENDAR",
+      "slot": "globe"
+    }
+  }
+}
