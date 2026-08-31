@@ -1,0 +1,109 @@
+{
+  "url": "http://127.0.0.1:3084/",
+  "errors": [],
+  "environment": {
+    "reducedMotion": false,
+    "shellAnimatedCount": 1
+  },
+  "inventory": [
+    {
+      "desc": "button.lklnoW_day lklnoW_.el",
+      "testid": null,
+      "animationName": "lklnoW_cyberSelPulse",
+      "transitionProperty": "all",
+      "infinite": true,
+      "rotation": false
+    }
+  ],
+  "results": {
+    "anim_1": {
+      "desc": "button.lklnoW_day lklnoW_.el",
+      "testid": null,
+      "animationName": "lklnoW_cyberSelPulse",
+      "transitionProperty": "all",
+      "infinite": true,
+      "rotation": false,
+      "samples": [
+        {
+          "angle": null,
+          "opacity": "0.998551",
+          "transform": "none",
+          "playState": "running",
+          "aabbCenter": {
+            "x": 1339.4453125,
+            "y": 420.1328125
+          }
+        },
+        {
+          "angle": null,
+          "opacity": "0.824267",
+          "transform": "none",
+          "playState": "running",
+          "aabbCenter": {
+            "x": 1339.4453125,
+            "y": 420.1328125
+          }
+        },
+        {
+          "angle": null,
+          "opacity": "0.702597",
+          "transform": "none",
+          "playState": "running",
+          "aabbCenter": {
+            "x": 1339.4453125,
+            "y": 420.1328125
+          }
+        },
+        {
+          "angle": null,
+          "opacity": "0.884081",
+          "transform": "none",
+          "playState": "running",
+          "aabbCenter": {
+            "x": 1339.4453125,
+            "y": 420.1328125
+          }
+        },
+        {
+          "angle": null,
+          "opacity": "0.997403",
+          "transform": "none",
+          "playState": "running",
+          "aabbCenter": {
+            "x": 1339.4453125,
+            "y": 420.1328125
+          }
+        },
+        {
+          "angle": null,
+          "opacity": "0.80776",
+          "transform": "none",
+          "playState": "running",
+          "aabbCenter": {
+            "x": 1339.4453125,
+            "y": 420.1328125
+          }
+        }
+      ],
+      "changed": true,
+      "running": true,
+      "duration": "2s",
+      "iteration": "infinite",
+      "rate": null,
+      "direction": null,
+      "rateOk": true,
+      "pivotDrift": null,
+      "pivotOk": true,
+      "extentOk": true
+    }
+  },
+  "verdict": {
+    "errorsZero": true,
+    "running": true,
+    "rateOk": true,
+    "pivotOk": true,
+    "extentOk": true,
+    "pass": true
+  },
+  "probedAt": "2026-08-31T11:04:07.540Z"
+}
