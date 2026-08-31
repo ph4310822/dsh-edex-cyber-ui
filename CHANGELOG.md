@@ -20,7 +20,7 @@ All notable changes to **dsh-edex-cyber-ui**.
   "CYBER WORKSPACE" title-bar frame over the original UI.
 - Animated preview (`preview.gif`) and static screenshot in the README.
 
-### Notes
-- npm packages staged at `0.1.0`: `@danielng23/dsh-edex-cyber-ui` +
-  `dsh-cyber-client-ui-edex` + `dsh-cyber-client-ui-theme-terminal` +
-  `dsh-cyber-host-system-metrics`.
+### Published
+- npm `@danielng23/dsh-edex-cyber-ui@0.1.0` (+ `dsh-cyber-client-ui-edex@0.1.0`,
+  `dsh-cyber-client-ui-theme-terminal@0.1.0`, `dsh-cyber-host-system-metrics@0.1.0`);
+  GitHub `ph4310822/dsh-edex-cyber-ui`, 10+ commits on main.
