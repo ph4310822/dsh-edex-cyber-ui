@@ -45,8 +45,8 @@ Each bar file declares its composition as a typed array:
 ```ts
 const LEFT_WIDGETS: LeftWidgetSlot[] = [
   { id: 'info', Component: InfoWidget },
-  { id: 'cpu', title: 'CPU', Component: CpuWidget },
-  { id: 'processes', title: 'PROCESSES', fill: true, Component: ProcessWidget },
+  { id: 'cpu', title: 'SALES', Component: SalesWidget },
+  { id: 'processes', title: 'GOALS', fill: true, Component: GoalsWidget },
 ]
 ```
 
@@ -55,8 +55,8 @@ const LEFT_WIDGETS: LeftWidgetSlot[] = [
 ```ts
 const RIGHT_WIDGETS: RightWidgetSlot[] = [
   { id: 'network-status', title: 'NETWORK STATUS', Component: NetworkStatusWidget },
-  { id: 'globe', title: 'WORLD VIEW', compact: true, Component: GlobeWidget },
-  { id: 'traffic', title: 'TRAFFIC', fill: true, Component: TrafficWidget },
+  { id: 'globe', title: 'CALENDAR', Component: CalendarWidget },
+  { id: 'traffic', title: 'SUBSCRIPTIONS', fill: true, Component: SubscriptionsWidget },
 ]
 ```
 
@@ -91,16 +91,16 @@ packages/ui-edex/src/client/
 │   ├── LeftBar.module.css            # .panel only
 │   └── widgets/
 │       ├── InfoWidget.tsx + .module.css
-│       ├── CpuWidget.tsx  + .module.css
-│       └── ProcessWidget.tsx + .module.css
+│       ├── SalesWidget.tsx  + .module.css   # big number + bars (replaces CpuWidget)
+│       └── GoalsWidget.tsx + .module.css    # value + controls (replaces ProcessWidget)
 │
 ├── right-bar/
 │   ├── RightBar.tsx                  # Registry + render loop
 │   ├── RightBar.module.css           # .panel only
 │   └── widgets/
 │       ├── NetworkStatusWidget.tsx + .module.css
-│       ├── GlobeWidget.tsx  + .module.css
-│       └── TrafficWidget.tsx + .module.css
+│       ├── CalendarWidget.tsx  + .module.css  # featured calendar (replaces GlobeWidget)
+│       └── SubscriptionsWidget.tsx + .module.css  # line chart (replaces TrafficWidget)
 │
 └── bottom-panel/
     ├── BottomBar.tsx                 # Registry + render loop (horizontal row)
