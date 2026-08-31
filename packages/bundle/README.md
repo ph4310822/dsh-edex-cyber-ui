@@ -1,28 +1,28 @@
 # @danielng23/dsh-edex-cyber-ui
 
-**DeepSeek Harness eDEX-UI shell plugin** — a terminal-inspired overlay for the
-DSH web GUI. Adds a classic eDEX-UI layout: system telemetry left bar, world-map
-right bar, filesystem browser, and a terminal-styled composer input — all wrapped
-around the original UI.
+**DeepSeek Harness eDEX-UI shell plugin — CYBER theme** — a terminal-inspired
+overlay for the DSH web GUI themed after a cyberpunk dashboard: neon
+electric-blue `#27c2ff` accent on deep navy surfaces, chamfered corner-bracket
+card frames, and a pulsing calendar.
 
 ![dsh-edex-cyber-ui screenshot](screenshot.png)
 
 ## Features
 
-- **Left bar** — system overview panel: CPU, memory, swap, processes, platform
-  info, and thermal/power state, with per-core CPU sparklines
-- **Right bar** — network status + encom-globe world view with endpoint markers
-  and spline links, plus a dual up/down traffic chart with grid
-- **Bottom-left** — filesystem browser: directory listing, file preview, storage
-  bar, with folder/file SVG icons in the theme green
-- **Bottom-right** — file preview pane (text, code, images)
-- **Terminal-styled composer** — flattened input capsule, green block caret, and
-  a `~/<workspace>` path prompt at the left edge of the input area
-- **Workspace-follow** — the dir panel and prompt track the active conversation's
-  workspace; switching sessions navigates both the filesystem browser and the
-  prompt
-- **Green-on-black skin** — token overrides recolour the entire original UI to
-  terminal green, without touching the user's theme preference
+- **Left bar** — system overview + **SALES** (big number + bar chart) and
+  **GOALS** (adjustable value with +/- controls + bar chart)
+- **Right bar** — network status, the featured **CALENDAR** month-grid widget
+  (copper pulsing selected date), and a **SUBSCRIPTIONS** growth line chart
+- **Bottom-left** — filesystem browser: directory listing, file preview,
+  storage bar, with folder/file SVG icons in the theme neon-blue
+- **Bottom-right** — file preview pane (text, code, images) and a real host
+  terminal
+- **Terminal-styled composer** — flattened input capsule, neon-blue block
+  caret, and a `~/<workspace>` path prompt at the left edge of the input area
+- **Workspace-follow** — the dir panel and prompt track the active
+  conversation's workspace
+- **CYBER skin** — token overrides recolour the entire original UI to the
+  neon-blue CYBER palette, without touching the user's theme preference
 
 ## Installation
 

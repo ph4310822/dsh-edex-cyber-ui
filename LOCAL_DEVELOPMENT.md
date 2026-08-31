@@ -540,3 +540,13 @@ See [dsh-x402-wallet](https://github.com/ph4310822/dsh-x402-wallet) —
 (`link-harness.sh`, `repoint-typert.mjs`, `prepublish.mjs`) implement all of
 the above, and its README documents the known harness limitations (forwarded
 events allowlist, typert generator gap, profile copies, Node engine).
+
+## Renaming the host package (npm publish)
+
+After renaming `@danielng23/dsh-cyber-host-system-metrics` (or any host
+package), the checked-in Typert manifest must be regenerated — the generator
+only runs inside the harness workspace:
+
+```sh
+node /path/to/deepseek-harness/scripts/gen-typert-external.mjs <plugin-root>
+```
